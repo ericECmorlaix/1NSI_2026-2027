@@ -1121,33 +1121,9 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     <center>
     <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
     </center>
- <!--
+ 
     - **Rassembler** sur [Capytale vos scripts du T1](https://capytale2.ac-paris.fr/web/c/90db-4819088){target=_blank}  ; 
 
-***
-
-## Du 03/11
-
-=== "CONTENU DE SÉANCE"
-
-    - Retour sur le T.A.F. à finir et à rendre... ;
-    - **Faire** les activités du notebook [Chaine-Le_BN_pour_traiter_les_textes_en_machine](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Chaine-Le_BN_pour_traiter_les_textes_en_machine.ipynb){target=_blank}
-    [Capytale n° de75-4442563](https://capytale2.ac-paris.fr/web/c/de75-4442563){target=_blank .md-button .md-button--primary} 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Chaine-Le_BN_pour_traiter_les_textes_en_machine.ipynb){ .md-button .md-button--primary}
-
-
-=== "TRAVAIL À FAIRE"
-
-    - **S'entrainer** à la [Manipulation de chaines de caractères](https://codex.forge.apps.education.fr/parcours/){target=_blank}
-    
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion :
-    
-
-    - **Découvrir** l'interface graphique **Dear PyGui** à l'aide de [sa documentation](https://dearpygui.readthedocs.io){target=_blank} et de [la playlist de Frédéric LEULEU](https://youtu.be/AtQAfI91GcI?si=uTl8KkSBcn3oDo-y){target=_blank} et d'autres tutoriels comme :
-
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/f80-gyFG0vA?si=n3pFw4YCGtgXSBNA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/sccsdWGZtAU?si=kavx8VIAgGI4ikgL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 
 ***
@@ -1160,18 +1136,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 === "TRAVAIL À FAIRE"
 
-    - **Rendre** les notebooks [ASCII et UTF8 pour coder les caracteres sur Capytale n° 4f0f-4075977](https://capytale2.ac-paris.fr/web/c/4f0f-4075977){target=_blank} et [bases de la programmation en Python sur Capytale n° d8b8-4145623](https://capytale2.ac-paris.fr/web/c/d8b8-4145623){target=_blank} ;
-
-    - **Rendre** vos scripts de conversion d'une couleur hexadécimale en (r,g,b), et d'un entier décimal vers binaire qui affiche un tableau tel que [là](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Binaire-Le_BN_pour_coder.ipynb#d%C3%A9cimal-%3E%3E%3E-binaire){target=_blank}, **ajouter** une colonne en hexadécimal en utilisant [la fonction `display()` pour afficher dans un notebook](https://nbviewer.org/urls/ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){target=_blank} 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){ .md-button .md-button--primary} ;
-
-    - **Renforcer** votre apprentissage des bases de la programmation en Python sur la [plateforme Algoréa](https://parcours.algorea.org/fr/a/3080878003834387961;p=4702,5794277797719192711,204136604821791621,540678427040899806;a=0){target=_blank} et sur [CodEx en réalisant le parcours SNT](https://codex.forge.apps.education.fr/parcours/#snt){target=_blank}
-     et **conserver** une trace de vos réalisations sur [Capytale n° 5644-4571970](https://capytale2.ac-paris.fr/web/c/5644-4571970){target=_blank .md-button .md-button--primary} ;
-
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center> 
+    
 
     - **Découvrir** l'interface graphique **Dear PyGui** à l'aide de [sa documentation](https://dearpygui.readthedocs.io){target=_blank} et de [la playlist de Frédéric LEULEU](https://youtu.be/AtQAfI91GcI?si=uTl8KkSBcn3oDo-y){target=_blank} et d'autres tutoriels comme :
 
@@ -1179,32 +1144,34 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/sccsdWGZtAU?si=kavx8VIAgGI4ikgL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+
+-->
+
 ***
 
-## Du 02/10
+## Du 02/11
 
 === "CONTENU DE SÉANCE"
 
-    - **Créer** un compte sur [FranceIOI](https://login.france-ioi.org/register){target=_blank} puis **rejoindre** le groupe [1NSI_2026-2027 sur la plateforme Algoréa](https://parcours.algorea.org/fr/groups/mine){target=_blank} avec le code `rsivadyjkp` ;
-    - Synthèse partielle sur les [bases de la programmation en Python](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Programmation_Python-Bases.ipynb){target=_blank} 
-    [Capytale n° d8b8-4145623](https://capytale2.ac-paris.fr/web/c/d8b8-4145623){target=_blank .md-button .md-button--primary} 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Programmation_Python-Bases.ipynb){ .md-button .md-button--primary}
-    - **Eprouver** vos compétences d'interpréteur de script Python en résolvant des défis d'algorithmie avec le robot virtuel [execubot 01](https://execubot.fr/game?levels=1+2+37+47+5+7+36+10+11+12+38+56+9+43+35+39+49+61+57+52+44+18+30+68+6+13+28+16+3+4+70+33+8+27+71+75+2000+66+72+1000+67+20+14+19+32&nbLevels=45&needTuto=true&needChrono=false&codeTracker=true){target=_blank} ;
+    - Retour sur le T.A.F. à finir et à rendre... ;
+    
+    - **Faire** les activités du notebook [Chaine-Le_BN_pour_traiter_les_textes_en_machine](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Chaines_de_caracteres.ipynb){target=_blank}
+    [Capytale n° de75-4442563](https://capytale2.ac-paris.fr/web/c/de75-4442563){target=_blank .md-button .md-button--primary} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Chaines_de_caracteres.ipynb){ .md-button .md-button--primary}
+
 
 === "TRAVAIL À FAIRE"
 
-    - **Finir** les activités et **rendre** le notebook [ASCII et UTF8 pour coder les caracteres sur Capytale n° 4f0f-4075977](https://capytale2.ac-paris.fr/web/c/4f0f-4075977){target=_blank} ;
-
-    - **Renforcer** votre apprentissage des bases de la programmation en Python sur la [plateforme Algoréa](https://parcours.algorea.org/fr/a/3080878003834387961;p=4702,5794277797719192711,204136604821791621,540678427040899806;a=0){target=_blank} ;
+    - **Se préparer** pour une évaluation par QCM (*Bases de Python + binaire, hexadécimal, ASCII et UTF-8)
     
-    - **Développer** vos scripts de conversion d'une couleur hexadécimale en (r,g,b), et d'un entier décimal vers binaire qui affiche un tableau tel que [là](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Binaire-Le_BN_pour_coder.ipynb#d%C3%A9cimal-%3E%3E%3E-binaire){target=_blank}, **ajouter** une colonne en hexadécimal en utilisant [la fonction `display()` pour afficher dans un notebook](https://nbviewer.org/urls/ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){target=_blank} 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){ .md-button .md-button--primary} ;
+    - **Rendre** les notebooks [ASCII et UTF8 pour coder les caracteres sur Capytale n° 4f0f-4075977](https://capytale2.ac-paris.fr/web/c/4f0f-4075977){target=_blank} et [bases de la programmation en Python sur Capytale n° d8b8-4145623](https://capytale2.ac-paris.fr/web/c/d8b8-4145623){target=_blank} ;
+ 
+    - **Développer** vos scripts de conversion d'une couleur hexadécimale en (r,g,b), et d'un entier décimal vers binaire qui affiche un tableau tel que [là](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Binaire.ipynb){target=_blank}, **ajouter** une colonne en hexadécimal en utilisant [la fonction `display()` pour afficher dans un notebook](https://nbviewer.org/urls/ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){target=_blank} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){ .md-button .md-button--primary} ;    
+    > ==**compléter** une copie de ce notebook dans votre classeur sur GitHub, **partager** par [mail] un lien pointant vers ce document et le **rendre** sur [Capytale n° f933-3969430](https://capytale2.ac-paris.fr/web/c/f933-3969430)==
+    
+    - **S'entrainer** à la [Manipulation de chaines de caractères](https://codex.forge.apps.education.fr/parcours/){target=_blank}
 
-    - **Découvrir** le système de numération des Shadoks et imaginer un script de conversion :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center> 
--->
 ***
 ## Du 05/10
 
