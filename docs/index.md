@@ -1091,14 +1091,8 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 === "CONTENU DE SÉANCE"
 
-    - **Finir**  et **rendre** les activités du notebook [Chaine-Le_BN_pour_traiter_les_textes_en_machine](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Chaine-Le_BN_pour_traiter_les_textes_en_machine.ipynb){target=_blank}
-    [Capytale n° `de75-4442563`](https://capytale2.ac-paris.fr/web/c/de75-4442563){target=_blank .md-button .md-button--primary} 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Chaine-Le_BN_pour_traiter_les_textes_en_machine.ipynb){ .md-button .md-button--primary}
-
-    - **Parcourir** le notebook présentant [Les_types_construits](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Les_types_construits.ipynb){target=_blank}
-    [Capytale n° `bd71-4571643`](https://capytale2.ac-paris.fr/web/c/bd71-4571643){target=_blank .md-button .md-button--primary}
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Les_types_construits.ipynb){ .md-button .md-button--primary}
-
+  
+  
     - **Lire** et **faire** les activités du notebook [Fonctions_et_modularisation](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){target=_blank}
     [Capytale n° `e5f7-4571767`](https://capytale2.ac-paris.fr/web/c/e5f7-4571767){target=_blank .md-button .md-button--primary}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){ .md-button .md-button--primary}
@@ -1106,35 +1100,14 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 === "TRAVAIL À FAIRE"
 
-    - **Rendre** tous les travaux finalisés ;
     
-    - **Se préparer** pour une évaluation par QCM (*Bases de Python + binaire, hexadécimal, ASCII et UTF-8, Chaines de caractères, Types construits, Fonctions et Module*) les 17 et 20/11 ;
-
     - **Répondre** aux questions du notebook [Fonctions_Logiques-Google_doodle.ipynb](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_Logiques-Google_doodle.ipynb){target="_blank"} sur [Capytale n° `0e33-4601596`](https://capytale2.ac-paris.fr/web/c/0e33-4601596){target=_blank .md-button .md-button--primary }
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_Logiques-Google_doodle.ipynb){ .md-button .md-button--primary }.
 
     - **Reprendre** votre apprentissage de la programmation en Python concernant les *listes*, les *fonctions*, les *boucles imbriquées* et les *opérateurs booléens* sur [futurecoder](https://fr.futurecoder.io/course/#IntroducingTheShell){:target="_blank"} -> ==**Compléter** votre [notebook jupyter visible sur Capytale n°`c69d-7011335`](https://capytale2.ac-paris.fr/web/c/c69d-7011335){target=_blank} résumé de vos apprentissages en Python ;
         
-    - **Valider** sur [CodEx vos apprentissages du T1](https://capytale2.ac-paris.fr/web/c/bcb2-7939069){target=_blank}  ;
-        
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
- 
-    - **Rassembler** sur [Capytale vos scripts du T1](https://capytale2.ac-paris.fr/web/c/90db-4819088){target=_blank}  ; 
-
-
-
-***
-## Le 16/10
-
-=== "CONTENU DE SÉANCE"
     
-    - QCM01 Bases de Python + binaire, hexadécimal, ASCII et UTF-8 ;
-    - Tournoi d'[execubot](https://execubot.fr/gameVersus?instr=on&if=on&elif=on&else=on&for=on&while=on&def=on){target=_blank} ;
 
-=== "TRAVAIL À FAIRE"
 
     
 
@@ -1144,8 +1117,38 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
     <iframe width="560" height="315" src="https://www.youtube.com/embed/sccsdWGZtAU?si=kavx8VIAgGI4ikgL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+- Tournoi d'[execubot](https://execubot.fr/gameVersus?instr=on&if=on&elif=on&else=on&for=on&while=on&def=on){target=_blank} ;
+
+- **Rassembler** sur [Capytale vos scripts du T1](https://capytale2.ac-paris.fr/web/c/90db-4819088){target=_blank}  ; 
+
 
 -->
+***
+## Du 05/11
+
+=== "CONTENU DE SÉANCE"
+    
+    - QCM02 Bases de Python + binaire, hexadécimal, ASCII et UTF-8 ;
+    - **Poursuivre** les activités du notebook [Chaine-Le_BN_pour_traiter_les_textes_en_machine](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Chaines_de_caracteres.ipynb){target=_blank}
+    [Capytale n° de75-4442563](https://capytale2.ac-paris.fr/web/c/de75-4442563){target=_blank .md-button .md-button--primary} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Chaines_de_caracteres.ipynb){ .md-button .md-button--primary}
+    - **Parcourir** le notebook présentant [Les types construits](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Les_types_construits.ipynb){target=_blank}
+    [Capytale n° `bd71-4571643`](https://capytale2.ac-paris.fr/web/c/bd71-4571643){target=_blank .md-button .md-button--primary}
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Les_types_construits.ipynb){ .md-button .md-button--primary}
+
+    
+=== "TRAVAIL À FAIRE"
+
+    - **Rendre** tous vos travaux finalisés ;
+    
+    - **Se préparer** pour une évaluation par QCM (*Bases de Python + binaire, hexadécimal, ASCII et UTF-8, Chaines de caractères, Types construits) ==pour le 09/11== ;
+
+    - **Développer** vos scripts de conversion d'une couleur hexadécimale en (r,g,b), et d'un entier décimal vers binaire qui affiche un tableau tel que [là](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Binaire.ipynb){target=_blank}, **ajouter** une colonne en hexadécimal en utilisant [la fonction `display()` pour afficher dans un notebook](https://nbviewer.org/urls/ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){target=_blank} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){ .md-button .md-button--primary} ;    
+    > ==**compléter** une copie de ce notebook dans votre classeur sur GitHub, **partager** par [mail] un lien pointant vers ce document et le **rendre** sur [Capytale n° f933-3969430](https://capytale2.ac-paris.fr/web/c/f933-3969430)==
+    
+    - **Valider** sur [CodEx vos apprentissages du T1](https://capytale2.ac-paris.fr/web/c/bcb2-7939069){target=_blank}  ;
+        
 
 ***
 
