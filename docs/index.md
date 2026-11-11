@@ -853,19 +853,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     et **rendre** votre travail via [Capytale n° `45e8-5599678`](https://capytale2.ac-paris.fr/web/c/45e8-5599678){target=_blank} ;
 
 ***
-## Du 12/02
 
-=== "CONTENU DE SÉANCE"
-
-    - **Faire** les activités du notebook [IHM_Web_Statique](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){target=_blank} 
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){ .md-button .md-button--primary} 
-    et remettre votre travail via [Capytale n° `45e8-5599678`](https://capytale2.ac-paris.fr/web/c/45e8-5599678){target=_blank} ;
-    
-    - ==**Constituer** progressivement une note, un memo personnel, résumé de vos apprentissages des langages HTML/CSS/JavaScript==
-
-=== "TRAVAIL À FAIRE"
-
-    - **Finaliser** et **rendre** toutes les activités engagées sur Capytale ce trimestre...
 
 ***
 ## Le 29/01
@@ -913,10 +901,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     - **Valider** progressivement sur [CodEx vos apprentissages du T2](https://capytale2.ac-paris.fr/web/c/63cd-8214374){target=_blank} et **conserver** une trace de vos réalisations sur [Capytale n° 5644-4571970](https://capytale2.ac-paris.fr/web/c/5644-4571970){target=_blank .md-button .md-button--primary} ;
     - **Poursuivre** l'exploration du module [ipycanvas](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){target=_blank}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){ .md-button .md-button--primary} ;        
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion visuel avec ipycanvas :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
+
 ***
 
 ## Du 15/01
@@ -940,10 +925,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     - **Valider** progressivement sur [CodEx vos apprentissages du T2](https://capytale2.ac-paris.fr/web/c/63cd-8214374){target=_blank} et **conserver** une trace de vos réalisations sur [Capytale n° 5644-4571970](https://capytale2.ac-paris.fr/web/c/5644-4571970){target=_blank .md-button .md-button--primary} ;
     - **Poursuivre** l'exploration du module [ipycanvas](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){target=_blank}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){ .md-button .md-button--primary} ;        
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion visuel avec ipycanvas :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
+
 ***
 
 ## Du 08/01
@@ -963,10 +945,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     - **Valider** progressivement sur [CodEx vos apprentissages du T2](https://capytale2.ac-paris.fr/web/c/63cd-8214374){target=_blank} et **conserver** une trace de vos réalisations sur [Capytale n° 5644-4571970](https://capytale2.ac-paris.fr/web/c/5644-4571970){target=_blank .md-button .md-button--primary} ;
     - **Poursuivre** l'exploration du module [ipycanvas](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){target=_blank}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){ .md-button .md-button--primary} ;        
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion visuel avec ipycanvas :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
+
 ***
 ***
 
@@ -985,10 +964,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     - **Valider** progressivement sur [CodEx vos apprentissages du T2](https://capytale2.ac-paris.fr/web/c/63cd-8214374){target=_blank} et **conserver** une trace de vos réalisations sur [Capytale n° 5644-4571970](https://capytale2.ac-paris.fr/web/c/5644-4571970){target=_blank .md-button .md-button--primary} ;
     - **Poursuivre** l'exploration du module [ipycanvas](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){target=_blank}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){ .md-button .md-button--primary} ;        
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion visuel avec ipycanvas :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
+
 ***
 
 ## Du 15/12
@@ -1039,10 +1015,7 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
     - Réviser pour une évaluation par QCM ;
     - **Valider** progressivement sur [CodEx vos apprentissages du T2](https://capytale2.ac-paris.fr/web/c/63cd-8214374){target=_blank} et **conserver** une trace de vos réalisations sur [Capytale n° 5644-4571970](https://capytale2.ac-paris.fr/web/c/5644-4571970){target=_blank .md-button .md-button--primary} ;
         
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion visuel avec ipycanvas :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
+
 ***
 
 ## Du 24/11
@@ -1064,18 +1037,14 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 === "TRAVAIL À FAIRE"
    
-    - **Valider** sur [CodEx vos apprentissages du T1](https://capytale2.ac-paris.fr/web/c/bcb2-7939069){target=_blank}  ;
+    
 
     - **Finaliser** votre apprentissage de la programmation en Python concernant les *listes*, les *fonctions*, les *boucles imbriquées* et les *opérateurs booléens* sur [futurecoder](https://fr.futurecoder.io/course/#IntroducingTheShell){:target="_blank"} -> ==**Compléter** votre [notebook jupyter visible sur Capytale n°9c9c-3840062](https://capytale2.ac-paris.fr/web/c/9c9c-3840062){target=_blank} résumé de vos apprentissages en  ;
 
     - **Découvrir** le module [ipycanvas](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){target=_blank}
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/ipycanvas-Le_BN_pour_dessiner.ipynb){ .md-button .md-button--primary}
       
-        
-    - **Découvrir** le système de numération des Shadoks et **imaginer** un script de conversion visuel avec ipycanvas :
-    <center>
-    <iframe width="560" height="315" src="https://www.youtube.com/embed/lP9PaDs2xgQ?si=tHVffSiabWDMU7Bz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-    </center>
+
 
 ***
 ## Les 18 et 20/11
@@ -1121,8 +1090,30 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
 - **Rassembler** sur [Capytale vos scripts du T1](https://capytale2.ac-paris.fr/web/c/90db-4819088){target=_blank}  ; 
 
-
+  
 -->
+***
+## Du 09/11
+
+=== "CONTENU DE SÉANCE"
+    
+    - QCM03 Bases de Python + binaire, hexadécimal, ASCII et UTF-8, chaine de caractère et types conctruits ;
+    - **Faire** les activités du notebook [IHM_Web_Statique](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){target=_blank} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){ .md-button .md-button--primary} 
+    et remettre votre travail via [Capytale n° `45e8-5599678`](https://capytale2.ac-paris.fr/web/c/45e8-5599678){target=_blank} ;    
+    - ==**Constituer** progressivement une note, un memo personnel, résumé de vos apprentissages des langages HTML/CSS/JavaScript==
+  
+    
+=== "TRAVAIL À FAIRE"
+
+    - **Finaliser** et **rendre** toutes les activités engagées sur Capytale ce trimestre...
+    
+    - **Développer** vos scripts de conversion d'une couleur hexadécimale en (r,g,b), et d'un entier décimal vers binaire qui affiche un tableau tel que [là](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Binaire.ipynb){target=_blank}, **ajouter** une colonne en hexadécimal en utilisant [la fonction `display()` pour afficher dans un notebook](https://nbviewer.org/urls/ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){target=_blank} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/bn/Display-Le_BN_pour_afficher.ipynb){ .md-button .md-button--primary} ;    
+    > ==**compléter** une copie de ce notebook dans votre classeur sur GitHub, **partager** par [mail] un lien pointant vers ce document et le **rendre** sur [Capytale n° f933-3969430](https://capytale2.ac-paris.fr/web/c/f933-3969430)==
+    
+    - **Valider** sur [CodEx vos apprentissages du T1](https://capytale2.ac-paris.fr/web/c/bcb2-7939069){target=_blank}  ;
+        
 ***
 ## Du 05/11
 
