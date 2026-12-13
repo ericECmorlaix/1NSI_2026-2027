@@ -1046,35 +1046,15 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
       
 
 
-***
-## Les 18 et 20/11
 
-=== "CONTENU DE SÉANCE"
     
-    - QCM02 et QCM03 Bases de Python + binaire, hexadécimal, ASCII et UTF-8, Chaines de caractères, Types construits, Fonctions et Module
+ 
 
-
-***
-
-## Du 10/11
-
-=== "CONTENU DE SÉANCE"
-
-  
-  
-    - **Lire** et **faire** les activités du notebook [Fonctions_et_modularisation](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){target=_blank}
-    [Capytale n° `e5f7-4571767`](https://capytale2.ac-paris.fr/web/c/e5f7-4571767){target=_blank .md-button .md-button--primary}
-    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){ .md-button .md-button--primary}
-
-
-=== "TRAVAIL À FAIRE"
 
     
     - **Répondre** aux questions du notebook [Fonctions_Logiques-Google_doodle.ipynb](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_Logiques-Google_doodle.ipynb){target="_blank"} sur [Capytale n° `0e33-4601596`](https://capytale2.ac-paris.fr/web/c/0e33-4601596){target=_blank .md-button .md-button--primary }
     [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_Logiques-Google_doodle.ipynb){ .md-button .md-button--primary }.
 
-    - **Reprendre** votre apprentissage de la programmation en Python concernant les *listes*, les *fonctions*, les *boucles imbriquées* et les *opérateurs booléens* sur [futurecoder](https://fr.futurecoder.io/course/#IntroducingTheShell){:target="_blank"} -> ==**Compléter** votre [notebook jupyter visible sur Capytale n°`c69d-7011335`](https://capytale2.ac-paris.fr/web/c/c69d-7011335){target=_blank} résumé de vos apprentissages en Python ;
-        
     
 
 
@@ -1092,6 +1072,24 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 
   
 -->
+***
+
+## Du 14/12
+
+=== "CONTENU DE SÉANCE"
+  
+    - **Lire** et **faire** les activités du notebook [Fonctions_et_modularisation](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){target=_blank}
+    [Capytale n° `e5f7-4571767`](https://capytale2.ac-paris.fr/web/c/e5f7-4571767){target=_blank .md-button .md-button--primary}
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){ .md-button .md-button--primary}
+    - **S'entrainer** pour la Nuit du Code en programmant en Python *"impératif"* un [Space Invaders ASCII](https://nuitducode.forge.apps.education.fr/asciitroid/index.html){target=_blank} ;
+
+=== "TRAVAIL À FAIRE"
+
+    - **Finaliser** et **rendre** les activités du notebook [IHM_Web_Statique](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){target=_blank} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){ .md-button .md-button--primary} 
+    et remettre votre travail via [Capytale n° `45e8-5599678`](https://capytale2.ac-paris.fr/web/c/45e8-5599678){target=_blank} ;    
+    - **Réviser** pour une évaluation par QCM pour le 17/12 ;
+
 ***
 ## Du 09/11
 
