@@ -1074,6 +1074,25 @@ Ce site s'adresse au groupe des élèves de première du lycée Notre Dame du Mu
 -->
 ***
 
+## Du 18/12
+
+=== "CONTENU DE SÉANCE"
+  
+    - **Lire** et **faire** les activités du notebook [Fonctions_et_modularisation](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){target=_blank}
+    [Capytale n° `e5f7-4571767`](https://capytale2.ac-paris.fr/web/c/e5f7-4571767){target=_blank .md-button .md-button--primary}
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/Fonctions_et_modularisation.ipynb){ .md-button .md-button--primary}
+    - **S'entrainer** pour la Nuit du Code en programmant en Python *"impératif"* un [Space Invaders ASCII](https://nuitducode.forge.apps.education.fr/asciitroid/index.html){target=_blank} ;
+
+=== "TRAVAIL À FAIRE"
+
+    - **Finaliser** et **rendre** les activités du notebook [IHM_Web_Statique](https://nbviewer.org/urls/ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){target=_blank} 
+    [:fontawesome-solid-download:](https://ericecmorlaix.github.io/1NSI_2026-2027/IHM_Web_Statique.ipynb){ .md-button .md-button--primary} 
+    et remettre votre travail via [Capytale n° `45e8-5599678`](https://capytale2.ac-paris.fr/web/c/45e8-5599678){target=_blank} ;    
+    - **Résoudre** les énigmes de cybersécurité du [ctf-1nsi26-27](https://aeif.ctflab.app/ctf-1nsi26-27) et [du jeu des ombres](https://le-jeu-des-ombres.forge.apps.education.fr/index.html){target=_blank} ;
+
+
+***
+
 ## Du 14/12
 
 === "CONTENU DE SÉANCE"
